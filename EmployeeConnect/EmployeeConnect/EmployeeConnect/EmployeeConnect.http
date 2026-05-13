@@ -1,0 +1,6 @@
+@EmployeeConnect_HostAddress = http://localhost:5014
+
+GET {{EmployeeConnect_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

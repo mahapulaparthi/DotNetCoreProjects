@@ -1,0 +1,97 @@
+﻿@model MoviesManagementApp.Models.LoginViewModel
+<style>
+    .error-message {
+        background-color: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+        padding: 10px;
+        margin-bottom: 20px;
+        border-radius: 5px;
+        text-align: center;
+    }
+    .container{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+    .logincard {
+        background-color: #ffff;
+        border-radius: 8px;
+        padding: 30px;
+        width: 500px;
+        height:400px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+        color: rgb(34, 92, 143);
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        align-content: center;
+    }
+
+    input {
+        margin-bottom: 20px;
+        padding: 15px;
+        border-radius: 5px;
+        border: 1px solid black;
+        background-color: #ffff;
+        width:350px;
+        align-self:center;
+    }
+
+    button {
+        width: 80px;
+        height: 30px;
+        padding: 0px;
+        margin: 10px;
+        align-self: center;
+        background-color: #28a745;
+        border: 1px solid black;
+        border-radius: 5px;
+    }
+
+    button:hover {
+            background-color: #218838;
+    }
+    a{
+        align-self:flex-end;
+        margin-right:40px;
+        font-weight:500;
+        color:black;
+    }
+    a:hover{
+        color:inherit;
+    }
+</style>
+@if (!ViewData.ModelState.IsValid)
+{
+    <div class="error-message">
+        @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+        {
+            <p>@error.ErrorMessage</p>
+        }
+    </div>
+}
+
+<div class="container">
+    <div class="logincard">
+        <h2>Login</h2>
+        <form asp-action="Login" asp-controller="Auth" method="post">
+            @Html.AntiForgeryToken()
+
+            <input asp-for="UserName" placeholder="Employee ID" />
+            <input asp-for="Password" type="password" placeholder="Password" />
+
+            <button type="submit">Sign in</button>
+            <a asp-action="Register" asp-controller="Auth">SignUp</a>
+        </form>
+
+    </div>
+</div>

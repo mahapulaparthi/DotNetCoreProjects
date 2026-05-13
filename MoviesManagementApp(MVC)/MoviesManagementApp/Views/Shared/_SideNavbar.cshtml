@@ -1,0 +1,56 @@
+﻿
+<style>
+    .nav-link {
+        color: black;
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 10px;
+        font-size:14px;
+    }
+
+    .nav-logo {
+        width: 20px;
+        height: 20px;
+        align-self: center;
+    }
+
+    #v-pills-dashboard-tab.nav-link.active,
+    #v-pills-movies-tab.nav-link.active,
+    #v-pills-myprofile-tab.nav-link.active,
+    #v-pills-about-tab.nav-link.active {
+        background-color: #fff;
+        color: rgb(8, 92, 171);
+        box-shadow: 0 0 0 0.1rem rgba(0, 0, 0, 0.1);
+    }
+</style>
+<div class="d-flex w-25 align-items-start">
+    <div class="nav flex-column nav-pills me-3" id="v-pills-tab" role="tablist" aria-orientation="vertical">
+        <button class="nav-link  @(ViewBag.ActivePage == "Dashboard" ? "active" : "")" id="v-pills-dashboard-tab" type="button" role="tab">
+            <img class="nav-logo" src="/Images/home-button.png" alt="logo" />Dashboard
+        </button>
+        <button class="nav-link @(ViewBag.ActivePage == "Movie" ? "active" : "")" id="v-pills-movies-tab" type="button" role="tab">
+            <img class="nav-logo" src="/Images/video.png" alt="logo" /> Movies
+        </button>
+        <button class="nav-link @(ViewBag.ActivePage == "Profile" ? "active" : "")" id="v-pills-myprofile-tab" type="button" role="tab">
+            <img class="nav-logo" src="/Images/user.png" alt="logo" />My Profile
+        </button>
+        <button class="nav-link @(ViewBag.ActivePage == "About" ? "active" : "")" id="v-pills-about-tab" type="button" role="tab">
+            <img class="nav-logo" src="/Images/information.png" alt="logo" />About
+        </button>
+    </div>
+</div>
+<script>
+    document.getElementById("v-pills-dashboard-tab").addEventListener("click", function () {
+        window.location.href = "/Dashboard/Index";
+    });
+    document.getElementById("v-pills-movies-tab").addEventListener("click", function () {
+        window.location.href = "/Movie/Index";
+    });
+    document.getElementById("v-pills-myprofile-tab").addEventListener("click", function () {
+        window.location.href = "/Profile/Index";
+    });
+    document.getElementById("v-pills-about-tab").addEventListener("click", function () {
+        window.location.href = "/About/Index";
+    });
+
+</script>

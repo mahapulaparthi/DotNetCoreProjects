@@ -1,0 +1,38 @@
+﻿@model IEnumerable<MovieResponse>
+@{
+    ViewBag.Title = "Movie";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+} 
+<style>
+    .container{
+        display:flex;
+    }
+    .nav-logo{
+        margin-right:5px;
+    }
+</style>
+<div class="container mt-4">
+    <div class="w-25">
+        @Html.Partial("_SideNavbar")
+    </div>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        @foreach (var movie in Model)
+        {
+            <div class="col">
+                <div class="card h-100 shadow-sm">
+                    <a href="@Url.Action("Details", "Movie", new { title = movie.Title })" class="view-icon">
+                        
+                    </a>
+                    <img src="~/Images/pexels-nguyendesigner-7800235.jpg" <img src="~/Images/view.png" alt="View" /> class="card-img-top" alt="Title" style="height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">@movie.Title</h5>
+                        <p class="card-text"><img class="nav-logo" src="/Images/genre.png" alt="logo" /> @string.Join(", ", movie.Genres.Select(g => g.GenreName))</p>
+                        <p class="card-text"><img class="nav-logo" src="/Images/director-chair.png" alt="logo" />@movie.Director.DirectorName</p>
+                        <p class="card-text"><img class="nav-logo" src="/Images/hourglass.png" alt="logo" />@movie.Duration</p>
+                        <p class="card-text"><img class="nav-logo" src="/Images/star.png" alt="logo" />@movie.Rating</p>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

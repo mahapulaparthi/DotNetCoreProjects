@@ -1,0 +1,6 @@
+@BosApi_HostAddress = http://localhost:5217
+
+GET {{BosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

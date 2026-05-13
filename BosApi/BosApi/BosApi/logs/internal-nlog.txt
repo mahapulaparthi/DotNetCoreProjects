@@ -1,0 +1,42 @@
+2024-11-24 12:57:59.1660 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2024-11-24 12:57:59.1857 Info Registered target NLog.Targets.FileTarget(Name=file)
+2024-11-24 12:57:59.1978 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2024-11-24 12:57:59.1978 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 12:57:59.2145 Info Configuration initialized.
+2024-11-24 12:57:59.3766 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 12:57:59.4536 Info Shutdown() called. Logger closing...
+2024-11-24 12:57:59.4536 Info Closing old configuration.
+2024-11-24 12:57:59.4628 Info Logger has been closed down.
+2024-11-24 12:58:35.1243 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2024-11-24 12:58:35.1387 Info Registered target NLog.Targets.FileTarget(Name=file)
+2024-11-24 12:58:35.1387 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2024-11-24 12:58:35.1491 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 12:58:35.1491 Info Configuration initialized.
+2024-11-24 12:58:35.2675 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 12:58:35.2876 Info Shutdown() called. Logger closing...
+2024-11-24 12:58:35.2876 Info Closing old configuration.
+2024-11-24 12:58:35.3109 Info Logger has been closed down.
+2024-11-24 13:00:38.4966 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2024-11-24 13:00:38.5145 Info Registered target NLog.Targets.FileTarget(Name=file)
+2024-11-24 13:00:38.5145 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2024-11-24 13:00:38.5258 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 13:00:38.5407 Info Configuration initialized.
+2024-11-24 13:00:38.6887 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 13:10:12.4125 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2024-11-24 13:10:12.5216 Info Registered target NLog.Targets.FileTarget(Name=file)
+2024-11-24 13:10:12.5582 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2024-11-24 13:10:12.6546 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 13:10:12.7165 Info Configuration initialized.
+2024-11-24 13:10:14.8834 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 13:13:54.6233 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2024-11-24 13:13:54.6466 Info Registered target NLog.Targets.FileTarget(Name=file)
+2024-11-24 13:13:54.6466 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2024-11-24 13:13:54.6766 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 13:13:54.6944 Info Configuration initialized.
+2024-11-24 13:13:55.0763 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 13:16:26.4750 Info Registered target NLog.Targets.ConsoleTarget(Name=console)
+2024-11-24 13:16:26.4910 Info Registered target NLog.Targets.FileTarget(Name=file)
+2024-11-24 13:16:26.4910 Info NLog, Version=5.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 5.3.4.2778. Product version: 5.3.4+73d83d3161d31288ca5c554cc50d27b6bed5f28b. GlobalAssemblyCache: False
+2024-11-24 13:16:26.5051 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog
+2024-11-24 13:16:26.5051 Info Configuration initialized.
+2024-11-24 13:16:26.6480 Info Validating config: TargetNames=file, console, ConfigItems=22 ConfigSection=NLog

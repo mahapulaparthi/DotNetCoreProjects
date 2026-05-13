@@ -1,0 +1,94 @@
+﻿<UserControl x:Class="CMD_Clinics_UI.Views.ClinicViews.AddClinicView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:CMD_Clinics_UI.Views.ClinicViews"
+             mc:Ignorable="d" 
+             d:DesignHeight="450" d:DesignWidth="800">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid>
+            <StackPanel Margin="150,20,0,0">
+                <TextBlock FontSize="24" FontWeight="DemiBold">Add Clinic</TextBlock>
+                <DockPanel Margin="20,30,0,0">
+                    <StackPanel>
+                        <TextBlock Margin="0,0,0,15">Name</TextBlock>
+                        <TextBox Height="40" Width="350"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Margin="20,0,0,15">Phone Number</TextBlock>
+                        <TextBox Margin="20,0,0,0" HorizontalAlignment="Left" Height="40" Width="350"/>
+                    </StackPanel>
+                </DockPanel>
+                <DockPanel>
+                    <StackPanel>
+                        <TextBlock Margin="20,20,0,15">Email</TextBlock>
+                        <TextBox Margin="20,0,0,0" HorizontalAlignment="Left" Height="40" Width="350"/>
+                    </StackPanel>
+                </DockPanel>
+                <DockPanel>
+                    <StackPanel>
+                        <TextBlock Margin="20,20,0,15">Location</TextBlock>
+                        <TextBox Margin="20,0,0,0" HorizontalAlignment="Left" Height="40" Width="720"/>
+                    </StackPanel>
+                </DockPanel>
+                <DockPanel Margin="20,30,0,0">
+                    <StackPanel>
+                        <TextBlock Margin="0,0,0,15">Opening Hours</TextBlock>
+                        <TextBox Height="40" Width="350"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Margin="20,0,0,15">Closing Hours</TextBlock>
+                        <TextBox Margin="20,0,0,0" HorizontalAlignment="Left" Height="40" Width="350"/>
+                    </StackPanel>
+                </DockPanel>
+                <DockPanel>
+                    <StackPanel>
+                        <TextBlock Margin="20,20,0,15">Street Address</TextBlock>
+                        <TextBox Margin="20,0,0,0" HorizontalAlignment="Left" Height="40" Width="720"/>
+                    </StackPanel>
+                </DockPanel>
+                <DockPanel Margin="20,30,0,0">
+                    <StackPanel>
+                        <TextBlock Margin="0,0,0,15">City</TextBlock>
+                        <TextBox Height="40" Width="350"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Margin="20,0,0,15">State</TextBlock>
+                        <TextBox Margin="20,0,0,0" HorizontalAlignment="Left" Height="40" Width="350"/>
+                    </StackPanel>
+                </DockPanel>
+                <DockPanel Margin="20,30,0,0">
+                    <StackPanel>
+                        <TextBlock Margin="0,0,0,15">Country</TextBlock>
+                        <TextBox Height="40" Width="350"/>
+                    </StackPanel>
+                    <StackPanel>
+                        <TextBlock Margin="20,0,0,15">ZipCode</TextBlock>
+                        <TextBox Margin="20,0,0,0" HorizontalAlignment="Left" Height="40" Width="350"/>
+                    </StackPanel>
+                </DockPanel>
+                <DockPanel Margin="20,30,0,0">
+                    <TextBlock DockPanel.Dock="Top" Margin="0,0,0,15" Text="Services Offered"/>
+                    <StackPanel DockPanel.Dock="Bottom" Orientation="Vertical">
+                        <CheckBox Margin="0,0,0,10" Content="Consultation" />
+                        <CheckBox Margin="0,0,0,10" Content="X-Ray" />
+                        <CheckBox Margin="0,0,0,10" Content="Blood Test" />
+                        <CheckBox Margin="0,0,0,10" Content="COVID Test" />
+                        <CheckBox Margin="0,0,0,10" Content="MRI Scan" />
+                        <CheckBox Margin="0,0,0,10" Content="Diagnostic" />
+                        <CheckBox Margin="0,0,0,10" Content="Emergency" />
+                        <CheckBox Margin="0,0,0,10" Content="Inpatient" />
+                        <CheckBox Margin="0,0,0,10" Content="Specialty" />
+                        <CheckBox Margin="0,0,0,10" Content="Surgical" />
+                        <CheckBox Margin="0,0,0,10" Content="Active Status" />
+                    </StackPanel>
+                </DockPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                    <Button Content="Submit" Width="100" Margin="10,0,10,0" />
+                    <Button Content="Create Clinic" Width="150" Margin="10,0,10,0" />
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</UserControl>

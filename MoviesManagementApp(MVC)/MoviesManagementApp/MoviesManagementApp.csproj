@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Exceptions\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\Images\cinema.png" />
+    <None Include="wwwroot\Images\home-button.png" />
+    <None Include="wwwroot\Images\information.png" />
+    <None Include="wwwroot\Images\user.png" />
+    <None Include="wwwroot\Images\video.png" />
+  </ItemGroup>
+
+</Project>

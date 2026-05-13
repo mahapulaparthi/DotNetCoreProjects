@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CMD.Clinics.API.DTOs\CMD.Clinics.API.DTOs.csproj" />
+    <ProjectReference Include="..\CMD.Clinics.Business.Models\CMD.Clinics.Business.Models.csproj" />
+  </ItemGroup>
+
+</Project>
